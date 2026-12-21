@@ -12,6 +12,8 @@ _copy:
     from: TIM2
   RAMECC1:
     from: RAMECC2
+  HASH:
+    from: ../svd/stm32h753.svd:HASH
 
 _derive:
   TIM4: TIM3
@@ -216,6 +218,10 @@ GPIO[A]:
   _include: collect/gpio/gpioa_afr.yaml
 GPIO[BCJK]:
   _include: collect/gpio/v2_derive.yaml
+
+HASH:
+  _include:
+    - collect/hash/v2.yaml
 
 HSEM:
   _strip:
